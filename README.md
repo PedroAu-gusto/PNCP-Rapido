@@ -11,7 +11,7 @@ O projeto permite pesquisar itens e visualizar informações como descrição, q
 Acesse o projeto online:
 
 ```
-https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO
+https://pedroau-gusto.github.io/PNCP-Rapido/
 ```
 
 ---
