@@ -1,0 +1,177 @@
+body{
+  font-family: Arial, sans-serif;
+  margin:40px;
+  background:#f5f7fb;
+  color:#1f2937;
+}
+
+/* busca */
+
+input{
+  padding:10px 12px;
+  font-size:15px;
+  border:1px solid #d1d5db;
+  border-radius:6px;
+  outline:none;
+  width:260px;
+}
+
+button{
+  padding:10px 16px;
+  font-size:15px;
+  border:none;
+  border-radius:6px;
+  background:#2563eb;
+  color:white;
+  cursor:pointer;
+  margin-left:6px;
+}
+
+button:hover{
+  background:#1d4ed8;
+}
+
+/* status */
+
+#status{
+  margin-top:15px;
+  font-size:14px;
+  color:#6b7280;
+}
+
+/* lista */
+
+#resultados{
+  margin-top:20px;
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+}
+
+/* card */
+
+.card{
+  background:white;
+  border-radius:12px;
+  padding:18px;
+  border:1px solid #e5e7eb;
+  box-shadow:0 3px 10px rgba(0,0,0,0.06);
+  transition:all .15s;
+}
+
+.card:hover{
+  transform:translateY(-3px);
+  box-shadow:0 10px 22px rgba(0,0,0,0.10);
+}
+
+/* título */
+
+.card-title{
+  font-size:18px;
+  font-weight:600;
+  color:#111827;
+  margin-bottom:8px;
+}
+
+/* objeto */
+
+.card-obj{
+  font-size:14px;
+  line-height:1.4;
+  color:#374151;
+  margin-bottom:10px;
+}
+
+/* orgao */
+
+.card-orgao{
+  font-size:13px;
+  color:#6b7280;
+  margin-bottom:12px;
+}
+
+/* link */
+
+.card-linkContrato a{
+  display:inline-block;
+  font-size:13px;
+  text-decoration:none;
+  background:#eef2ff;
+  color:#3730a3;
+  padding:6px 10px;
+  border-radius:6px;
+  margin-bottom:14px;
+}
+
+.card-linkContrato a:hover{
+  background:#e0e7ff;
+}
+
+/* itens */
+
+.card-itens{
+  border-top:1px solid #f0f0f0;
+  padding-top:12px;
+}
+
+/* item individual */
+
+.item{
+  font-size:13px;
+  line-height:1.5;
+  padding:8px 0;
+}
+
+.item b{
+  color:#111827;
+}
+
+.item hr{
+  border:none;
+  border-top:1px solid #f1f5f9;
+  margin-top:8px;
+}
+
+.item-check{
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+}
+
+.item-check input{
+  display:none;
+}
+
+.checkmark{
+  width:18px;
+  height:18px;
+  border:2px solid #cbd5e1;
+  border-radius:5px;
+  background:white;
+  cursor:pointer;
+  position:relative;
+  flex-shrink:0;
+  transition:all .15s;
+}
+
+.item-check input:checked + .checkmark{
+  background:#2563eb;
+  border-color:#2563eb;
+}
+
+.item-check input:checked + .checkmark::after{
+  content:"";
+  position:absolute;
+  left:4px;
+  top:1px;
+  width:5px;
+  height:9px;
+  border:2px solid white;
+  border-top:none;
+  border-left:none;
+  transform:rotate(45deg);
+}
+
+.item-content{
+  flex:1;
+}
